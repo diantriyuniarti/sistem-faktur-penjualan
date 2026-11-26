@@ -52,7 +52,7 @@ Aplikasi ini menerapkan standar industri sesuai standar kompetensi SKKNI:
 * **Database Transactions**: Mencegah data *orphan* atau stok corrupt saat transaksi gagal di tengah proses.
 
 ```text
-aistem-faktur-penjualan/
+sistem-faktur-penjualan/
 ├── assets/                       # File aset statis (CSS, JS kustom, Icons)
 ├── classes/                      # Kelas OOP logika bisnis terpusat
 │   ├── Auth.php                  # Manajemen autentikasi & session
@@ -89,7 +89,7 @@ aistem-faktur-penjualan/
 
 1. **Clone repository ini ke folder `htdocs`:**
    ```bash
-   git clone git@github.com:diantriyuniarti/aistem-faktur-penjualan.git C:/xampp/htdocs/sistem-faktur-penjualan
+   git clone git@github.com:diantriyuniarti/sistem-faktur-penjualan.git C:/xampp/htdocs/sistem-faktur-penjualan
    ```
 
 2. **Impor Basis Data:**
